@@ -1,0 +1,4 @@
+[
+  {"company": "Cruise", "slug": "cruise", "search": "Cruise employees", "min_connect": 3},
+  {"company": "Casetext", "slug": "casetext", "search": "Casetext employees", "min_connect": 3}
+]
